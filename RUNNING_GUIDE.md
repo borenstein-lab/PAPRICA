@@ -20,6 +20,7 @@ This guide provides step-by-step instructions for running all five models from t
 | `analysis/example/train_all_models.py`                   | Train selected model(s) on the example synthetic data   | Writes results to `results/<run_identifier>/...` |
 | `analysis/example/generate_model_summary_plots.py`       | Create summary figures after training (example)         | Writes to `results/<run_identifier>/summary_.../`|
 | `analysis/paper_data/ibd_train_all_models.py`            | Paper-specific training pipeline (IBD dataset example)  | Writes results to `results/<run_identifier>/...` |
+| `analysis/comparison_to_alternative_integration_methods/ibd_train_l_and_f.py` | Train the IBD baseline comparison models only | Runs LOCATE (`l`) and MOFA+ (`f`) baselines |
 
 ## Environment Setup
 

@@ -4,6 +4,8 @@
 
 This codebase implements the five neural network models compared in our study: PAPRICA and four baseline architectures representing successive advances in multi-omic integration. These models enable accurate, scalable integration and analysis of complex microbiome data, supporting both cross-omic prediction and phenotype prediction tasks.
 
+For the IBD baseline comparison against the main methods, use `analysis/comparison_to_alternative_integration_methods/ibd_train_l_and_f.py`. That script runs only LOCATE (`l`) and MOFA+ (`f`).
+
 <div align="center">
   <img src="models.png" alt="Model Architectures" width="600"/>
 </div>
